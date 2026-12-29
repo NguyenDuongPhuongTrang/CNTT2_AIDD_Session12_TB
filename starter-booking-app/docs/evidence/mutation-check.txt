@@ -1,0 +1,51 @@
+
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (196.5917ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (2.6596ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (9.5901ms)
+✔ hai lịch liền kề đều được nhận (14.7769ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (11.3558ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (10.3352ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (17.4776ms)
+✔ hủy lịch không tồn tại trả 404 (1.9842ms)
+✔ reschedules a valid booking in place and updates room slots (211.7044ms)
+✔ rejects reschedule when endTime is not after startTime (13.5448ms)
+✔ rejects reschedule when date or time format is invalid or missing (14.5446ms)
+✔ returns 404 when rescheduling a non-existent booking (1.8076ms)
+✖ rejects rescheduling a cancelled booking (26.611ms)
+✔ rejects rescheduling a booking that has already started (10.8261ms)
+✔ rejects rescheduling a future booking to a past date or time (10.0009ms)
+✔ rejects rescheduling into a slot overlapping another active booking in the same room (15.8624ms)
+✔ allows rescheduling overlapping with the booking own previous slot (13.3986ms)
+✔ allows rescheduling into a slot freed by a cancelled booking (22.9866ms)
+✔ rescheduling one occurrence in a weekly series does not change siblings (15.1075ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 18
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 553.1888
+
+✖ failing tests:
+
+test at tests\reschedule-booking.test.js:119:1
+✖ rejects rescheduling a cancelled booking (26.611ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 409
+  
+      at TestContext.<anonymous> (file:///D:/AI_DRIVEN/SS12/homework-session-12/starter-booking-app/tests/reschedule-booking.test.js:134:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 409,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

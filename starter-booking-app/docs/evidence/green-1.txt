@@ -1,0 +1,24 @@
+
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (223.1927ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (6.5136ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (16.0124ms)
+✔ hai lịch liền kề đều được nhận (21.8361ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (17.0717ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (11.7691ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (19.2478ms)
+✔ hủy lịch không tồn tại trả 404 (2.276ms)
+✔ reschedules a valid booking in place and updates room slots (305.9722ms)
+✔ rejects reschedule when endTime is not after startTime (14.7317ms)
+✔ rejects reschedule when date or time format is invalid or missing (15.0107ms)
+✔ returns 404 when rescheduling a non-existent booking (2.0853ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 614.0683

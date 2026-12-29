@@ -1,0 +1,16 @@
+Câu giao việc gợi ý. Thay phần trong <...>.
+
+1. Plan
+Đọc AGENTS.md và code hiện tại. Tôi muốn thêm tính năng <tên> với các tiêu chí: <dán tiêu chí>. Lập docs/plans/<feature-name>.md gồm 2 đến 4 task nhỏ làm theo TDD, mỗi task ghi test cần viết và cách kiểm trên trình duyệt. Nêu cách giữ dữ liệu đang có. Chưa viết code.
+
+2. Đỏ
+Làm task <số>: chỉ viết test theo tiêu chí, chưa viết code. Chạy npm test, cho tôi biết test nào trượt và trượt vì sao. Dừng ở đó.
+
+3. Xanh
+Viết code để các test của task <số> qua. Không sửa file test. Chạy toàn bộ npm test và báo kết quả. Chưa commit.
+
+4. Thử test
+Tạm bỏ quy tắc "<quy tắc>" trong code (không sửa test), chạy npm test và báo test nào trượt. Không commit. Sau đó khôi phục lại như cũ.
+
+5. Phát hành (hội thoại mới)
+Kiểm xem bản này phát hành được chưa: git sạch, npm test, build, docs/deploy.md còn đúng, không có khóa trong repo. Chỉ báo cáo, chưa đưa lên mạng.

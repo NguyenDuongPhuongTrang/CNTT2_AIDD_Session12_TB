@@ -1,0 +1,101 @@
+
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (183.0268ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (3.851ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (9.4845ms)
+✔ hai lịch liền kề đều được nhận (10.8159ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (9.8339ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (8.3558ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (13.2406ms)
+✔ hủy lịch không tồn tại trả 404 (1.6948ms)
+✖ reschedules a valid booking in place and updates room slots (206.1424ms)
+✖ rejects reschedule when endTime is not after startTime (11.1504ms)
+✖ rejects reschedule when date or time format is invalid or missing (10.4185ms)
+✖ returns 404 when rescheduling a non-existent booking (2.9493ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 8
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 423.0075
+
+✖ failing tests:
+
+test at tests\reschedule-booking.test.js:19:1
+✖ reschedules a valid booking in place and updates room slots (206.1424ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  404 !== 200
+  
+      at TestContext.<anonymous> (file:///D:/AI_DRIVEN/SS12/homework-session-12/starter-booking-app/tests/reschedule-booking.test.js:35:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\reschedule-booking.test.js:56:1
+✖ rejects reschedule when endTime is not after startTime (11.1504ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  404 !== 400
+  
+      at TestContext.<anonymous> (file:///D:/AI_DRIVEN/SS12/homework-session-12/starter-booking-app/tests/reschedule-booking.test.js:69:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 400,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\reschedule-booking.test.js:83:1
+✖ rejects reschedule when date or time format is invalid or missing (10.4185ms)
+  AssertionError [ERR_ASSERTION]: Expected 400 for payload {"date":"2099-02-31","startTime":"11:00","endTime":"12:00"}
+  
+  404 !== 400
+  
+      at TestContext.<anonymous> (file:///D:/AI_DRIVEN/SS12/homework-session-12/starter-booking-app/tests/reschedule-booking.test.js:100:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 400,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\reschedule-booking.test.js:109:1
+✖ returns 404 when rescheduling a non-existent booking (2.9493ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'Không tìm thấy'
+  - 'Không tìm thấy lịch đặt'
+                   ^
+  
+      at TestContext.<anonymous> (file:///D:/AI_DRIVEN/SS12/homework-session-12/starter-booking-app/tests/reschedule-booking.test.js:116:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Không tìm thấy',
+    expected: 'Không tìm thấy lịch đặt',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
